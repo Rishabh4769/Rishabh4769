@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210" role="img" aria-label="CORTEX">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+  <rect width="560" height="210" rx="16" fill="url(#g)"/>
+  <rect x="1" y="1" width="558" height="208" rx="15" fill="none" stroke="#ec4899" stroke-opacity=".45"/>
+  <rect x="0" y="0" width="6" height="210" fill="#ec4899"/>
+  <text x="28" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="1" fill="#f0f6fc">CORTEX</text>
+  <text x="532" y="44" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#ec4899">PRIVATE BUILD</text>
+  <text x="28" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#c9d1d9"><tspan x="28" dy="0">Local-first AI desktop assistant — brain plus hands,</tspan><tspan x="28" dy="21">proposal-and-gates execution, runs on-device.</tspan><tspan x="28" dy="21">Private while it matures.</tspan></text>
+  <text x="28" y="186" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#ec4899">python · ollama · local llm</text>
+</svg>

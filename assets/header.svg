@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Rishabh Joshi — Cybersecurity Builder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#101a3a"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#06b6d4"/><stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="38"/></filter>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".55">
+    <ellipse cx="240" cy="40" rx="330" ry="110" fill="#7c3aed">
+      <animate attributeName="cx" values="240;330;240" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="880" cy="20" rx="360" ry="120" fill="#06b6d4">
+      <animate attributeName="cx" values="880;790;880" dur="17s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="600" cy="300" rx="420" ry="110" fill="#34d399" opacity=".5"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity=".05">
+    <line x1="0" y1="0" x2="0" y2="300"/><line x1="60" y1="0" x2="60" y2="300"/><line x1="120" y1="0" x2="120" y2="300"/><line x1="180" y1="0" x2="180" y2="300"/><line x1="240" y1="0" x2="240" y2="300"/><line x1="300" y1="0" x2="300" y2="300"/><line x1="360" y1="0" x2="360" y2="300"/><line x1="420" y1="0" x2="420" y2="300"/><line x1="480" y1="0" x2="480" y2="300"/><line x1="540" y1="0" x2="540" y2="300"/><line x1="600" y1="0" x2="600" y2="300"/><line x1="660" y1="0" x2="660" y2="300"/><line x1="720" y1="0" x2="720" y2="300"/><line x1="780" y1="0" x2="780" y2="300"/><line x1="840" y1="0" x2="840" y2="300"/><line x1="900" y1="0" x2="900" y2="300"/><line x1="960" y1="0" x2="960" y2="300"/><line x1="1020" y1="0" x2="1020" y2="300"/><line x1="1080" y1="0" x2="1080" y2="300"/><line x1="1140" y1="0" x2="1140" y2="300"/><line x1="1200" y1="0" x2="1200" y2="300"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/>
+  </g>
+  <rect x="28" y="28" width="1144" height="244" rx="18" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".14"/>
+  <text x="64" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="3" fill="#f0f6fc">RISHABH JOSHI</text>
+  <rect x="66" y="132" width="300" height="4" rx="2" fill="url(#aurora)"/>
+  <text x="64" y="176" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" letter-spacing="4" fill="#a5f3fc">CYBERSECURITY BUILDER</text>
+  <text x="64" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">Network security · Intrusion detection · Detection engineering</text>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">
+    <rect x="880" y="84" width="250" height="40" rx="20" fill="#ffffff" fill-opacity=".07" stroke="#06b6d4" stroke-opacity=".6"/>
+    <circle cx="908" cy="104" r="6" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="926" y="110">BUILDING · PLEXUS</text>
+    <rect x="880" y="140" width="250" height="40" rx="20" fill="#ffffff" fill-opacity=".07" stroke="#7c3aed" stroke-opacity=".7"/>
+    <text x="906" y="166">ISC² CC · MAY 2027</text>
+  </g>
+</svg>
